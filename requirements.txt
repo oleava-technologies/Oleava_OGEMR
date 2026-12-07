@@ -1,0 +1,11 @@
+# Oleava OGEMR, GCC notebook
+# Lower bounds are the versions the notebook was tested with (Python 3.12).
+pandas>=3.0
+numpy>=2.0
+openpyxl>=3.1      # reads the data workbooks, writes outputs/*.xlsx
+jinja2>=3.1        # pandas Styler (the formatted tables)
+Pillow>=10         # logo in the map panel
+ipython>=8
+ipykernel>=6
+jupyterlab>=4
+nbconvert>=7       # optional: run the notebook from the command line
